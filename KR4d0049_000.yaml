@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0049/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部三
+  hash: sha256:f07461303fab15c789ad7c1df69e91ba77e3a1645c0ea5d385f94292466f69db
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0049_WYG_000-1a, image: WYG1097/WYG1097-0001a.png}
+body:
+  text: 西溪集别集類二宋提要臣等謹案西溪集十卷宋沈遘撰遘字文通錢塘人以䕃為郊社齊郎皇祐元年舉進士第一執政以已官者不應先多士奏改第二歷知杭州開封府皆有能名終於翰林學士事蹟具宋史本傳所作西溪集本十卷南宋初有從事郎處州司理參軍髙布者與遘弟遼雲巢編遘從叔括長興集合刻於括蒼名吳興三沈集以是編為首然史稱遘通判江寧還朝奏本治論十篇為仁宗所嘉賞而集中竟未之載則亦非全帙矣遘以文學致身而吏事精敏一時推為軼材其知制誥時所撰詞命大都莊重溫厚猶有古人典質之風詩亦清俊流逸不染俗韻第二卷末題楊州山光寺二詩其一有夾注稱為盧中甫和詩其髙臺已傾曲池平一首已見前而重出於此字句稍不同詩下亦有夾注稱傳自山光寺壁與集中異云云疑皆髙布校刋時所增入非原集之舊也乾隆四十三年八月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:1207d2b8da185a8231c464a242c1e02b719ad6fb34b26922902f9be9089f11a5
+metadata:
+  title: 西溪集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:51:49.916932'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4d0049/KR4d0049_000.txt
+hash: sha256:870c5084ee88d3a8eeef337338386cfe47d4270e4f4662ea03baae18525168b3
